@@ -1,0 +1,26 @@
+{
+  "name": "p07-production-platform-capstone",
+  "version": "1.0.0",
+  "description": "Production Platform Capstone — Next.js app with Supabase auth, Stripe billing, monitoring, and Docker deployment",
+  "scripts": {
+    "start": "next start",
+    "dev": "next dev",
+    "build": "next build",
+    "test": "jest --verbose"
+  },
+  "dependencies": {
+    "next": "^14.1.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "@supabase/supabase-js": "^2.39.0",
+    "stripe": "^14.11.0",
+    "@sentry/nextjs": "^7.91.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "@testing-library/react": "^14.1.2",
+    "@testing-library/jest-dom": "^6.1.6"
+  },
+  "license": "MIT"
+}
